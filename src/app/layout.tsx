@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import clsx from "clsx";
 import { fontSans } from "@/config/fonts";
-import TanstackProvider from "@/components/providers/TanstackProvider";
-import { ThemeProvider } from "@/components/providers/theme-provider";
+import TanstackProvider from "@/providers/TanstackProvider";
+import { ThemeProvider } from "@/providers/theme-provider";
 import { siteConfig } from "@/config/site";
 import "@/styles/globals.css";
 
