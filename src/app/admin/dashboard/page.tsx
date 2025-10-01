@@ -272,16 +272,16 @@
         };
 
         try {
-          // 1. Fetch Stats Card Data (จาก Reports API)
-          const statsResponse = fetch(`${'https://tech-job-final-backend.onrender.com'}/api/reports/stats?range=${timeRange}`, fetchOptions);
+          // 1. Fetch Stats Card Data 
+          const statsResponse = fetch(`${'https://tech-job-final-backend.onrender.com'}/api/${timeRange}`, fetchOptions);
           
-          // 2. Fetch Completed Graph Data (จาก Reports API)
-          const graphResponse = fetch(`${'https://tech-job-final-backend.onrender.com'}/api/reports/graph-completed?range=${timeRange}`, fetchOptions); // 🚨 Endpoint สมมติ
+          // 2. Fetch Completed Graph Data 
+          const graphResponse = fetch(`${'https://tech-job-final-backend.onrender.com'}/api/jobs ${timeRange}`, fetchOptions); 
           
-          // 3. Fetch Item Stock Data (จาก Inventory API)
+          // 3. Fetch Item Stock Data 
           const stockResponse = fetch(`${'https://tech-job-final-backend.onrender.com'}/api/inventory/items`, fetchOptions); 
           
-          // 4. Fetch Pending Withdrawal Requests Data (จาก Inventory API)
+          // 4. Fetch Pending Withdrawal Requests Data 
           const requestsResponse = fetch(`${'https://tech-job-final-backend.onrender.com'}/api/inventory/requests`, fetchOptions); 
 
           // รอการตอบกลับทั้งหมดพร้อมกัน
