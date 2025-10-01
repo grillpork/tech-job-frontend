@@ -3,13 +3,13 @@ export type SiteConfig = typeof siteConfig;
 export const siteConfig = {
   name: "Next.js + HeroUI",
   description: "Make beautiful websites regardless of your design experience.",
-  navItems: [
+  adminNavItems: [
     {
       label: "Home",
       href: "/",
     },
     {
-      label: "Create",
+      label: "Createssss",
       href: "/create",
     },
     {
@@ -25,7 +25,7 @@ export const siteConfig = {
       href: "/profile",
     },
   ],
-  navMenuItems: [
+  employeeNavMenuItems: [
     {
       label: "Profile",
       href: "/profile",
@@ -43,7 +43,7 @@ export const siteConfig = {
       href: "/team",
     },
     {
-      label: "Calendar",
+      label: "Calendarsss",
       href: "/calendar",
     },
     {
