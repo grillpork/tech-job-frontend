@@ -31,7 +31,7 @@ const handleLogin = async (e: React.FormEvent) => {
 
     // ตรวจสอบ role แล้วส่งไปที่หน้าที่ถูกต้อง
     if (userRole === 'admin') {
-      router.push('/admin');
+      router.push('/admin/dashboard');
     } else {
       router.push('/employee');
     }
